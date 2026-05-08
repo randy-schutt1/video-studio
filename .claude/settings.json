@@ -1,0 +1,9 @@
+{
+  "model": "claude-opus-4-7",
+  "theme": "dark",
+  "permissions": {
+    "bash": ["audio/*", "video/*", "python*", "ffmpeg*", "node*", "bun*"],
+    "read": ["**/*.md", "**/*.json", "**/*.py", "**/*.ts", "**/*.html"],
+    "write": [".env", "project.md", "videos/edit/**/*"]
+  }
+}
